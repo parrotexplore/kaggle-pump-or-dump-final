@@ -56,6 +56,26 @@ python scoring/score.py
 
 prints the number of day results checked and the number of mismatches with `standings/` (expected: 0).
 
+## Run a notebook yourself
+
+Every run in this repository was made in Kaggle's own Docker image for Python notebooks,
+[`gcr.io/kaggle-images/python:v170`](https://github.com/Kaggle/docker-python), with no internet access,
+4 CPU threads, 31 GB of memory and a one-hour limit. The competition data was mounted at the same path
+Kaggle uses, so the notebooks run without edits:
+
+```
+docker run --rm --network none --cpus 4 -m 31g \
+  -v /path/to/competition/data:/kaggle/input/competitions/memecoins-pump-or-dump:ro \
+  -v "$PWD/work":/kaggle/working -w /kaggle/working \
+  gcr.io/kaggle-images/python:v170 \
+  timeout 3600 jupyter nbconvert --to notebook --execute notebook.ipynb --output executed.ipynb
+```
+
+Put `notebook.ipynb` into `work/` first; the notebook writes `submission.csv` there.
+
+The same notebooks should also run on Kaggle itself: add the competition as an input to a Kaggle notebook
+and run it there.
+
 ## Notes
 
 - Intermediate files the notebooks wrote while running (feature caches, saved models) are not included;
