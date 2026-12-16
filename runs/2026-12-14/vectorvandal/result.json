@@ -1,0 +1,10 @@
+{
+ "test_day": "2026-12-14",
+ "participant": "vectorvandal",
+ "status": "ok",
+ "pnl": 8.175908,
+ "buys": 3,
+ "runtime_s": 141,
+ "version": 2,
+ "n_tokens": 373
+}

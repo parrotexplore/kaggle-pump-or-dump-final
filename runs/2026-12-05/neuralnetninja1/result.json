@@ -1,0 +1,10 @@
+{
+ "test_day": "2026-12-05",
+ "participant": "neuralnetninja1",
+ "status": "ok",
+ "pnl": 2.874999,
+ "buys": 10,
+ "runtime_s": 162,
+ "version": 3,
+ "n_tokens": 222
+}

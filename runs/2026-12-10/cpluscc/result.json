@@ -1,0 +1,10 @@
+{
+ "test_day": "2026-12-10",
+ "participant": "cpluscc",
+ "status": "ok",
+ "pnl": -6.189316,
+ "buys": 9,
+ "runtime_s": 867,
+ "version": 3,
+ "n_tokens": 274
+}

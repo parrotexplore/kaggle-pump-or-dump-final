@@ -1,0 +1,10 @@
+{
+ "test_day": "2026-12-04",
+ "participant": "amauryreceveur",
+ "status": "ok",
+ "pnl": 2.088008,
+ "buys": 5,
+ "runtime_s": 259,
+ "version": 2,
+ "n_tokens": 278
+}

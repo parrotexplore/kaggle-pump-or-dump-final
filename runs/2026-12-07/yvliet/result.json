@@ -1,0 +1,10 @@
+{
+ "test_day": "2026-12-07",
+ "participant": "yvliet",
+ "status": "ok",
+ "pnl": 7.1,
+ "buys": 4,
+ "runtime_s": 456,
+ "version": 13,
+ "n_tokens": 263
+}

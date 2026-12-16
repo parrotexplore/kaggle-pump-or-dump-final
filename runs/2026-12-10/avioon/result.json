@@ -1,0 +1,10 @@
+{
+ "test_day": "2026-12-10",
+ "participant": "avioon",
+ "status": "ok",
+ "pnl": 1.999646,
+ "buys": 2,
+ "runtime_s": 87,
+ "version": 4,
+ "n_tokens": 274
+}

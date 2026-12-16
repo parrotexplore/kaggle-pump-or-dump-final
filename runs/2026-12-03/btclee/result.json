@@ -1,0 +1,10 @@
+{
+ "test_day": "2026-12-03",
+ "participant": "btclee",
+ "status": "ok",
+ "pnl": 1.208094,
+ "buys": 1,
+ "runtime_s": 75,
+ "version": 1,
+ "n_tokens": 302
+}

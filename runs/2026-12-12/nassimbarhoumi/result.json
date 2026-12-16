@@ -1,0 +1,10 @@
+{
+ "test_day": "2026-12-12",
+ "participant": "nassimbarhoumi",
+ "status": "ok",
+ "pnl": 2.539497,
+ "buys": 5,
+ "runtime_s": 92,
+ "version": 1,
+ "n_tokens": 365
+}

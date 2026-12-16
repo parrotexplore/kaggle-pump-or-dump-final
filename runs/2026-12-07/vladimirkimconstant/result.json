@@ -1,0 +1,10 @@
+{
+ "test_day": "2026-12-07",
+ "participant": "vladimirkimconstant",
+ "status": "ok",
+ "pnl": 1.1,
+ "buys": 8,
+ "runtime_s": 95,
+ "version": 3,
+ "n_tokens": 263
+}

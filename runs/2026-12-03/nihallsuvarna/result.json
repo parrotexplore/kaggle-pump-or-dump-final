@@ -1,0 +1,10 @@
+{
+ "test_day": "2026-12-03",
+ "participant": "nihallsuvarna",
+ "status": "ok",
+ "pnl": 10.987746,
+ "buys": 13,
+ "runtime_s": 76,
+ "version": 4,
+ "n_tokens": 302
+}

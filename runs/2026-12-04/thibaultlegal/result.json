@@ -1,0 +1,10 @@
+{
+ "test_day": "2026-12-04",
+ "participant": "thibaultlegal",
+ "status": "ok",
+ "pnl": 4.8,
+ "buys": 7,
+ "runtime_s": 298,
+ "version": 2,
+ "n_tokens": 278
+}

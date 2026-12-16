@@ -1,0 +1,10 @@
+{
+ "test_day": "2026-12-12",
+ "participant": "notoverkil",
+ "status": "ok",
+ "pnl": -2.895436,
+ "buys": 3,
+ "runtime_s": 466,
+ "version": 3,
+ "n_tokens": 365
+}

@@ -1,0 +1,10 @@
+{
+ "test_day": "2026-12-12",
+ "participant": "ekhiibarrondo",
+ "status": "ok",
+ "pnl": -2.3,
+ "buys": 5,
+ "runtime_s": 608,
+ "version": 21,
+ "n_tokens": 365
+}

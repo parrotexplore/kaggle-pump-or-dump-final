@@ -1,0 +1,10 @@
+{
+ "test_day": "2026-12-08",
+ "participant": "rendiklowor",
+ "status": "ok",
+ "pnl": 3.24854,
+ "buys": 9,
+ "runtime_s": 391,
+ "version": 1,
+ "n_tokens": 256
+}

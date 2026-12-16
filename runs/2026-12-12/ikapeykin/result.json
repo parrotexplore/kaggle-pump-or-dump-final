@@ -1,0 +1,10 @@
+{
+ "test_day": "2026-12-12",
+ "participant": "ikapeykin",
+ "status": "ok",
+ "pnl": -4.3,
+ "buys": 7,
+ "runtime_s": 1468,
+ "version": 17,
+ "n_tokens": 365
+}

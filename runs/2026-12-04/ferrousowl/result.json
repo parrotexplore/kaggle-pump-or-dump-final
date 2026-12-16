@@ -1,0 +1,10 @@
+{
+ "test_day": "2026-12-04",
+ "participant": "ferrousowl",
+ "status": "ok",
+ "pnl": 6.145845,
+ "buys": 11,
+ "runtime_s": 217,
+ "version": 1,
+ "n_tokens": 278
+}

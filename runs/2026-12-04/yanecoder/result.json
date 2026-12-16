@@ -1,0 +1,10 @@
+{
+ "test_day": "2026-12-04",
+ "participant": "yanecoder",
+ "status": "ok",
+ "pnl": -2.0,
+ "buys": 2,
+ "runtime_s": 123,
+ "version": 30,
+ "n_tokens": 278
+}

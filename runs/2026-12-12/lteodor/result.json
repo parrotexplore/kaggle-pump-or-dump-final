@@ -1,0 +1,10 @@
+{
+ "test_day": "2026-12-12",
+ "participant": "lteodor",
+ "status": "ok",
+ "pnl": -1.3,
+ "buys": 4,
+ "runtime_s": 703,
+ "version": 6,
+ "n_tokens": 365
+}

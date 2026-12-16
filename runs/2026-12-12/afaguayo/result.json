@@ -1,0 +1,10 @@
+{
+ "test_day": "2026-12-12",
+ "participant": "afaguayo",
+ "status": "ok",
+ "pnl": -0.481452,
+ "buys": 1,
+ "runtime_s": 247,
+ "version": 3,
+ "n_tokens": 365
+}

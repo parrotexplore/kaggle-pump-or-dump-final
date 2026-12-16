@@ -1,0 +1,10 @@
+{
+ "test_day": "2026-12-08",
+ "participant": "senypro",
+ "status": "ok",
+ "pnl": 2.3,
+ "buys": 12,
+ "runtime_s": 657,
+ "version": 6,
+ "n_tokens": 256
+}

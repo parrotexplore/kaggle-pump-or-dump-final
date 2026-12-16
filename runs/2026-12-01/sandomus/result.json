@@ -1,0 +1,10 @@
+{
+ "test_day": "2026-12-01",
+ "participant": "sandomus",
+ "status": "ok",
+ "pnl": -0.214237,
+ "buys": 1,
+ "runtime_s": 2266,
+ "version": 7,
+ "n_tokens": 290
+}

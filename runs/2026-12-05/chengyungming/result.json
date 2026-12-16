@@ -1,0 +1,10 @@
+{
+ "test_day": "2026-12-05",
+ "participant": "chengyungming",
+ "status": "ok",
+ "pnl": 8.432665,
+ "buys": 8,
+ "runtime_s": 280,
+ "version": 1,
+ "n_tokens": 222
+}

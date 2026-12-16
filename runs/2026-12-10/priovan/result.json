@@ -1,0 +1,10 @@
+{
+ "test_day": "2026-12-10",
+ "participant": "priovan",
+ "status": "ok",
+ "pnl": -2.3,
+ "buys": 6,
+ "runtime_s": 212,
+ "version": 2,
+ "n_tokens": 274
+}

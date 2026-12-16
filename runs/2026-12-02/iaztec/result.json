@@ -1,0 +1,10 @@
+{
+ "test_day": "2026-12-02",
+ "participant": "iaztec",
+ "status": "ok",
+ "pnl": 0.014692,
+ "buys": 4,
+ "runtime_s": 875,
+ "version": 5,
+ "n_tokens": 302
+}

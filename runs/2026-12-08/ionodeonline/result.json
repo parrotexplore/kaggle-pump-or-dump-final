@@ -1,0 +1,10 @@
+{
+ "test_day": "2026-12-08",
+ "participant": "ionodeonline",
+ "status": "ok",
+ "pnl": -3.0,
+ "buys": 3,
+ "runtime_s": 29,
+ "version": 99,
+ "n_tokens": 256
+}

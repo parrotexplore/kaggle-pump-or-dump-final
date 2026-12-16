@@ -1,0 +1,10 @@
+{
+ "test_day": "2026-12-12",
+ "participant": "beefjesus",
+ "status": "ok",
+ "pnl": 1.7,
+ "buys": 4,
+ "runtime_s": 539,
+ "version": 2,
+ "n_tokens": 365
+}

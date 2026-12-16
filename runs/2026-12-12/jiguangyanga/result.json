@@ -1,0 +1,10 @@
+{
+ "test_day": "2026-12-12",
+ "participant": "jiguangyanga",
+ "status": "ok",
+ "pnl": -0.8,
+ "buys": 4,
+ "runtime_s": 97,
+ "version": 8,
+ "n_tokens": 365
+}

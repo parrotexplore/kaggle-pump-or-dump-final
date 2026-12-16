@@ -1,0 +1,10 @@
+{
+ "test_day": "2026-12-10",
+ "participant": "forneuroparadigm",
+ "status": "ok",
+ "pnl": -3.5,
+ "buys": 18,
+ "runtime_s": 190,
+ "version": 1,
+ "n_tokens": 274
+}

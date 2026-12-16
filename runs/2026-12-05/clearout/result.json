@@ -1,0 +1,10 @@
+{
+ "test_day": "2026-12-05",
+ "participant": "clearout",
+ "status": "ok",
+ "pnl": -2.388186,
+ "buys": 3,
+ "runtime_s": 155,
+ "version": 2,
+ "n_tokens": 222
+}

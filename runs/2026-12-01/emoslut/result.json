@@ -1,0 +1,10 @@
+{
+ "test_day": "2026-12-01",
+ "participant": "emoslut",
+ "status": "ok",
+ "pnl": -0.873312,
+ "buys": 2,
+ "runtime_s": 409,
+ "version": 6,
+ "n_tokens": 290
+}

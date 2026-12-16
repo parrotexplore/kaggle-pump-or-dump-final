@@ -1,0 +1,10 @@
+{
+ "test_day": "2026-12-08",
+ "participant": "zerocopysh",
+ "status": "ok",
+ "pnl": 2.871474,
+ "buys": 7,
+ "runtime_s": 1133,
+ "version": 1,
+ "n_tokens": 256
+}

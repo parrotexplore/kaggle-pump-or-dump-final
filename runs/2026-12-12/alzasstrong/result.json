@@ -1,0 +1,10 @@
+{
+ "test_day": "2026-12-12",
+ "participant": "alzasstrong",
+ "status": "ok",
+ "pnl": -3.030872,
+ "buys": 6,
+ "runtime_s": 635,
+ "version": 1,
+ "n_tokens": 365
+}

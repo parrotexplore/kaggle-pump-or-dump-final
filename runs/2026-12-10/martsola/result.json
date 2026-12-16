@@ -1,0 +1,10 @@
+{
+ "test_day": "2026-12-10",
+ "participant": "martsola",
+ "status": "ok",
+ "pnl": -8.0,
+ "buys": 8,
+ "runtime_s": 219,
+ "version": 4,
+ "n_tokens": 274
+}

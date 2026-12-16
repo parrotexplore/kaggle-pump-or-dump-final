@@ -1,0 +1,10 @@
+{
+ "test_day": "2026-12-04",
+ "participant": "tehpait",
+ "status": "ok",
+ "pnl": 3.7,
+ "buys": 3,
+ "runtime_s": 98,
+ "version": 2,
+ "n_tokens": 278
+}

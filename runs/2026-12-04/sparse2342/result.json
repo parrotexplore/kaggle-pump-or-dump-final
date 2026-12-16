@@ -1,0 +1,10 @@
+{
+ "test_day": "2026-12-04",
+ "participant": "sparse2342",
+ "status": "ok",
+ "pnl": 4.574068,
+ "buys": 5,
+ "runtime_s": 258,
+ "version": 34,
+ "n_tokens": 278
+}

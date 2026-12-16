@@ -1,0 +1,10 @@
+{
+ "test_day": "2026-12-10",
+ "participant": "mixnota",
+ "status": "ok",
+ "pnl": -5.615801,
+ "buys": 13,
+ "runtime_s": 217,
+ "version": 1,
+ "n_tokens": 274
+}

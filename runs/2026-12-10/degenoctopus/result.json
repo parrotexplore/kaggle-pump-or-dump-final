@@ -1,0 +1,10 @@
+{
+ "test_day": "2026-12-10",
+ "participant": "degenoctopus",
+ "status": "ok",
+ "pnl": -5.6,
+ "buys": 11,
+ "runtime_s": 46,
+ "version": 5,
+ "n_tokens": 274
+}

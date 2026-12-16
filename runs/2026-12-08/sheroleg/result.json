@@ -1,0 +1,10 @@
+{
+ "test_day": "2026-12-08",
+ "participant": "sheroleg",
+ "status": "ok",
+ "pnl": 7.8,
+ "buys": 9,
+ "runtime_s": 726,
+ "version": 4,
+ "n_tokens": 256
+}

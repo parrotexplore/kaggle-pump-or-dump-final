@@ -1,0 +1,10 @@
+{
+ "test_day": "2026-12-09",
+ "participant": "wenliu",
+ "status": "ok",
+ "pnl": -2.656567,
+ "buys": 25,
+ "runtime_s": 84,
+ "version": 1,
+ "n_tokens": 259
+}

@@ -1,0 +1,10 @@
+{
+ "test_day": "2026-12-03",
+ "participant": "listyy",
+ "status": "ok",
+ "pnl": 11.398062,
+ "buys": 11,
+ "runtime_s": 246,
+ "version": 2,
+ "n_tokens": 302
+}

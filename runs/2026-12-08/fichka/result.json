@@ -1,0 +1,10 @@
+{
+ "test_day": "2026-12-08",
+ "participant": "fichka",
+ "status": "ok",
+ "pnl": 11.4,
+ "buys": 2,
+ "runtime_s": 1993,
+ "version": 1,
+ "n_tokens": 256
+}

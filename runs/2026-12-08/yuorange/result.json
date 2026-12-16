@@ -1,0 +1,10 @@
+{
+ "test_day": "2026-12-08",
+ "participant": "yuorange",
+ "status": "ok",
+ "pnl": 1.461285,
+ "buys": 9,
+ "runtime_s": 183,
+ "version": 2,
+ "n_tokens": 256
+}

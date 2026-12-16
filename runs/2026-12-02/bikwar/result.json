@@ -1,0 +1,10 @@
+{
+ "test_day": "2026-12-02",
+ "participant": "bikwar",
+ "status": "ok",
+ "pnl": 1.7,
+ "buys": 1,
+ "runtime_s": 649,
+ "version": 2,
+ "n_tokens": 302
+}

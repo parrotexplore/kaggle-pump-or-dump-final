@@ -1,0 +1,10 @@
+{
+ "test_day": "2026-12-12",
+ "participant": "tipkrut",
+ "status": "ok",
+ "pnl": -1.0,
+ "buys": 1,
+ "runtime_s": 304,
+ "version": 7,
+ "n_tokens": 365
+}

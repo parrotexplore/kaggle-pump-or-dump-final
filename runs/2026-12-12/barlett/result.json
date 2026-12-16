@@ -1,0 +1,10 @@
+{
+ "test_day": "2026-12-12",
+ "participant": "barlett",
+ "status": "ok",
+ "pnl": 0.0,
+ "buys": 0,
+ "runtime_s": 442,
+ "version": 4,
+ "n_tokens": 365
+}

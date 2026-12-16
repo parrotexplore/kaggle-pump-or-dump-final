@@ -1,0 +1,10 @@
+{
+ "test_day": "2026-12-12",
+ "participant": "abozten",
+ "status": "ok",
+ "pnl": -5.615293,
+ "buys": 9,
+ "runtime_s": 385,
+ "version": 9,
+ "n_tokens": 365
+}

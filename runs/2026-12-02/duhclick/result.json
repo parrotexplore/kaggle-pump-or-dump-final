@@ -1,0 +1,10 @@
+{
+ "test_day": "2026-12-02",
+ "participant": "duhclick",
+ "status": "ok",
+ "pnl": -3.867439,
+ "buys": 5,
+ "runtime_s": 29,
+ "version": 3,
+ "n_tokens": 302
+}

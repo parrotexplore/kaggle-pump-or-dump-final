@@ -1,0 +1,10 @@
+{
+ "test_day": "2026-12-12",
+ "participant": "lightningv08",
+ "status": "ok",
+ "pnl": -6.928489,
+ "buys": 8,
+ "runtime_s": 779,
+ "version": 1,
+ "n_tokens": 365
+}

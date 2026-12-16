@@ -1,0 +1,10 @@
+{
+ "test_day": "2026-12-10",
+ "participant": "rainforrest",
+ "status": "ok",
+ "pnl": -2.170312,
+ "buys": 3,
+ "runtime_s": 29,
+ "version": 4,
+ "n_tokens": 274
+}

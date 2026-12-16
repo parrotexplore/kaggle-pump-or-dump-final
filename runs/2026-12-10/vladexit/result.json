@@ -1,0 +1,10 @@
+{
+ "test_day": "2026-12-10",
+ "participant": "vladexit",
+ "status": "ok",
+ "pnl": -2.0,
+ "buys": 2,
+ "runtime_s": 951,
+ "version": 1,
+ "n_tokens": 274
+}

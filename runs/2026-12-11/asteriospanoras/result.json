@@ -1,0 +1,10 @@
+{
+ "test_day": "2026-12-11",
+ "participant": "asteriospanoras",
+ "status": "ok",
+ "pnl": -2.0,
+ "buys": 2,
+ "runtime_s": 480,
+ "version": 1,
+ "n_tokens": 281
+}

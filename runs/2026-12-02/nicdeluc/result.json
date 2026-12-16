@@ -1,0 +1,10 @@
+{
+ "test_day": "2026-12-02",
+ "participant": "nicdeluc",
+ "status": "ok",
+ "pnl": -0.088743,
+ "buys": 2,
+ "runtime_s": 96,
+ "version": 2,
+ "n_tokens": 302
+}

@@ -1,0 +1,10 @@
+{
+ "test_day": "2026-12-08",
+ "participant": "zetaspark24",
+ "status": "ok",
+ "pnl": -1.622935,
+ "buys": 3,
+ "runtime_s": 143,
+ "version": 1,
+ "n_tokens": 256
+}

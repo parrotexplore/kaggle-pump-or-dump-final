@@ -1,0 +1,10 @@
+{
+ "test_day": "2026-12-10",
+ "participant": "wukiwi",
+ "status": "ok",
+ "pnl": -0.6,
+ "buys": 7,
+ "runtime_s": 75,
+ "version": 8,
+ "n_tokens": 274
+}

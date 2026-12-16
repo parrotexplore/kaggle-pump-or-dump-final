@@ -1,0 +1,10 @@
+{
+ "test_day": "2026-12-08",
+ "participant": "thisray",
+ "status": "ok",
+ "pnl": -4.702128,
+ "buys": 7,
+ "runtime_s": 372,
+ "version": 4,
+ "n_tokens": 256
+}

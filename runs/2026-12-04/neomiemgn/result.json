@@ -1,0 +1,10 @@
+{
+ "test_day": "2026-12-04",
+ "participant": "neomiemgn",
+ "status": "ok",
+ "pnl": 0.996787,
+ "buys": 4,
+ "runtime_s": 102,
+ "version": 3,
+ "n_tokens": 278
+}

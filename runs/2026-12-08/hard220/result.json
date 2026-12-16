@@ -1,0 +1,10 @@
+{
+ "test_day": "2026-12-08",
+ "participant": "hard220",
+ "status": "ok",
+ "pnl": 3.4,
+ "buys": 2,
+ "runtime_s": 829,
+ "version": 4,
+ "n_tokens": 256
+}

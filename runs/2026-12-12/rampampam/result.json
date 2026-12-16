@@ -1,0 +1,10 @@
+{
+ "test_day": "2026-12-12",
+ "participant": "rampampam",
+ "status": "ok",
+ "pnl": -5.24719,
+ "buys": 8,
+ "runtime_s": 285,
+ "version": 6,
+ "n_tokens": 365
+}

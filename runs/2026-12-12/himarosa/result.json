@@ -1,0 +1,10 @@
+{
+ "test_day": "2026-12-12",
+ "participant": "himarosa",
+ "status": "ok",
+ "pnl": -3.0,
+ "buys": 3,
+ "runtime_s": 752,
+ "version": 2,
+ "n_tokens": 365
+}

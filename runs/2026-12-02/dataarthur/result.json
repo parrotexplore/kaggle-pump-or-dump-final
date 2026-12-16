@@ -1,0 +1,10 @@
+{
+ "test_day": "2026-12-02",
+ "participant": "dataarthur",
+ "status": "ok",
+ "pnl": 1.7,
+ "buys": 1,
+ "runtime_s": 267,
+ "version": 12,
+ "n_tokens": 302
+}

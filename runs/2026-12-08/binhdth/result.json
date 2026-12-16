@@ -1,0 +1,10 @@
+{
+ "test_day": "2026-12-08",
+ "participant": "binhdth",
+ "status": "ok",
+ "pnl": -12.881131,
+ "buys": 25,
+ "runtime_s": 215,
+ "version": 14,
+ "n_tokens": 256
+}

@@ -1,0 +1,10 @@
+{
+ "test_day": "2026-12-08",
+ "participant": "normaliza",
+ "status": "ok",
+ "pnl": -6.423276,
+ "buys": 15,
+ "runtime_s": 131,
+ "version": 1,
+ "n_tokens": 256
+}

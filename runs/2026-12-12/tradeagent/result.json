@@ -1,0 +1,10 @@
+{
+ "test_day": "2026-12-12",
+ "participant": "tradeagent",
+ "status": "ok",
+ "pnl": -6.138758,
+ "buys": 8,
+ "runtime_s": 187,
+ "version": 2,
+ "n_tokens": 365
+}

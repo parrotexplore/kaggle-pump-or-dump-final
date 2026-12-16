@@ -1,0 +1,10 @@
+{
+ "test_day": "2026-12-12",
+ "participant": "ctogaurav",
+ "status": "ok",
+ "pnl": -6.0,
+ "buys": 6,
+ "runtime_s": 878,
+ "version": 2,
+ "n_tokens": 365
+}

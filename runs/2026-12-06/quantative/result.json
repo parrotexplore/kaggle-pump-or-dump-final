@@ -1,0 +1,10 @@
+{
+ "test_day": "2026-12-06",
+ "participant": "quantative",
+ "status": "ok",
+ "pnl": 0.0,
+ "buys": 0,
+ "runtime_s": 292,
+ "version": 6,
+ "n_tokens": 237
+}

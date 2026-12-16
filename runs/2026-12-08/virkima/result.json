@@ -1,0 +1,10 @@
+{
+ "test_day": "2026-12-08",
+ "participant": "virkima",
+ "status": "ok",
+ "pnl": -2.0,
+ "buys": 2,
+ "runtime_s": 387,
+ "version": 6,
+ "n_tokens": 256
+}

@@ -1,0 +1,10 @@
+{
+ "test_day": "2026-12-11",
+ "participant": "mateoallmer",
+ "status": "ok",
+ "pnl": -1.014513,
+ "buys": 2,
+ "runtime_s": 185,
+ "version": 10,
+ "n_tokens": 281
+}

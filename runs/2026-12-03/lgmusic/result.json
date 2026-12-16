@@ -1,0 +1,10 @@
+{
+ "test_day": "2026-12-03",
+ "participant": "lgmusic",
+ "status": "ok",
+ "pnl": 5.8,
+ "buys": 8,
+ "runtime_s": 1228,
+ "version": 4,
+ "n_tokens": 302
+}

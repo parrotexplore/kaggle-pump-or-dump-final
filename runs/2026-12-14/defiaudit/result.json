@@ -1,0 +1,10 @@
+{
+ "test_day": "2026-12-14",
+ "participant": "defiaudit",
+ "status": "ok",
+ "pnl": 2.7,
+ "buys": 2,
+ "runtime_s": 87,
+ "version": 4,
+ "n_tokens": 373
+}

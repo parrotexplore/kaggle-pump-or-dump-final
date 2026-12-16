@@ -1,0 +1,10 @@
+{
+ "test_day": "2026-12-03",
+ "participant": "dmitryignatenko",
+ "status": "ok",
+ "pnl": -0.322715,
+ "buys": 2,
+ "runtime_s": 402,
+ "version": 1,
+ "n_tokens": 302
+}

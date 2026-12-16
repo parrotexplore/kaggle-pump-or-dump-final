@@ -1,0 +1,10 @@
+{
+ "test_day": "2026-12-03",
+ "participant": "anchiri",
+ "status": "ok",
+ "pnl": -1.3,
+ "buys": 5,
+ "runtime_s": 273,
+ "version": 4,
+ "n_tokens": 302
+}

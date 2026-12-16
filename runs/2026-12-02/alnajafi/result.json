@@ -1,0 +1,10 @@
+{
+ "test_day": "2026-12-02",
+ "participant": "alnajafi",
+ "status": "ok",
+ "pnl": 15.072727,
+ "buys": 4,
+ "runtime_s": 765,
+ "version": 1,
+ "n_tokens": 302
+}

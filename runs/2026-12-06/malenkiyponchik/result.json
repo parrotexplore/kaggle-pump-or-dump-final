@@ -1,0 +1,10 @@
+{
+ "test_day": "2026-12-06",
+ "participant": "malenkiyponchik",
+ "status": "ok",
+ "pnl": 8.440382,
+ "buys": 10,
+ "runtime_s": 150,
+ "version": 6,
+ "n_tokens": 237
+}

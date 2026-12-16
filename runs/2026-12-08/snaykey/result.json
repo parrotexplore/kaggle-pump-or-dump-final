@@ -1,0 +1,10 @@
+{
+ "test_day": "2026-12-08",
+ "participant": "snaykey",
+ "status": "ok",
+ "pnl": -6.853588,
+ "buys": 13,
+ "runtime_s": 79,
+ "version": 1,
+ "n_tokens": 256
+}

@@ -1,0 +1,10 @@
+{
+ "test_day": "2026-12-08",
+ "participant": "alexwrt",
+ "status": "ok",
+ "pnl": 1.471474,
+ "buys": 1,
+ "runtime_s": 206,
+ "version": 5,
+ "n_tokens": 256
+}
